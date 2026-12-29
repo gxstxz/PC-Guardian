@@ -1,39 +1,61 @@
 🖥️ PC Guardian
 
-Monitoramento de hardware e desempenho do computador em tempo real.
+Real-Time PC Hardware Monitoring for Windows
 
-O PC Guardian é uma aplicação desktop desenvolvida em Python para monitorar o desempenho e a saúde do computador, permitindo acompanhar informações importantes sobre os componentes de hardware através de uma interface gráfica.
+PC Guardian is a desktop application designed to monitor computer hardware and system performance in real time through a clean and intuitive graphical interface.
 
-🚀 Funcionalidades
+The application provides useful information about hardware usage, temperatures, system resources and overall computer performance.
 
-Monitoramento do uso da CPU.
+✨ Features
 
-Acompanhamento do consumo de memória RAM.
+CPU Monitoring — Track processor usage in real time.
 
-Monitoramento da GPU.
+RAM Monitoring — Monitor memory consumption and availability.
 
-Visualização de temperaturas dos componentes.
+GPU Monitoring — Track graphics card information and usage.
 
-Monitoramento de armazenamento.
+Temperature Monitoring — Monitor hardware temperatures.
 
-Acompanhamento da conexão com a internet.
+Disk Monitoring — Check storage usage and available space.
 
-Alertas para situações de uso elevado.
+Internet Monitoring — Track network connectivity.
 
-Visualização de informações de desempenho.
+Performance Alerts — Identify high resource usage.
 
-🛠️ Tecnologias utilizadas
+Performance Dashboard — Visualize system information in one place.
 
-Python — Linguagem principal.
+🛠️ Technologies
 
-CustomTkinter — Interface gráfica.
+Python
 
-Psutil — Monitoramento de recursos do sistema.
+CustomTkinter
 
-SQLite — Armazenamento de dados.
+Psutil
 
-Matplotlib — Visualização de gráficos.
+LibreHardwareMonitor
 
-LibreHardwareMonitor — Monitoramento de hardware e temperaturas.
+PyInstaller
 
-PyInstaller — Geração do executável Windows.
+📥 Download
+
+Latest Version: v1.0.0
+
+Download PC Guardian 1.0
+
+Download the Windows executable from the Releases section.
+
+🖥️ Platform
+
+Windows
+
+🎯 Project Purpose
+
+PC Guardian was developed as a practical software development project to explore hardware monitoring, system resource management, Python development and desktop application creation.
+
+👨‍💻 Author
+
+Developed by Gustavo.
+
+Built with Python and Claude Code.
+
+⭐ If you find this project interesting, consider giving it a star!
